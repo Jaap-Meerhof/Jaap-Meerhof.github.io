@@ -2,91 +2,91 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Projects on Jaap Meerhof</title>
-    <link>https://jaap-meerhof.github.io/projects/</link>
+    <link>http://localhost:1313/projects/</link>
     <description>Recent content in Projects on Jaap Meerhof</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
     <copyright>© 2026 Jaap Meerhof</copyright>
-    <lastBuildDate>Sat, 24 Jun 2023 18:24:02 +0200</lastBuildDate><atom:link href="https://jaap-meerhof.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 24 Jun 2023 18:24:02 +0200</lastBuildDate><atom:link href="http://localhost:1313/projects/index.xml" rel="self" type="application/rss+xml" />
     
     <item>
       <title>Local AI</title>
-      <link>https://jaap-meerhof.github.io/projects/llms/</link>
+      <link>http://localhost:1313/projects/llms/</link>
       <pubDate>Fri, 18 Dec 2026 16:44:33 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/llms/</guid>
+      <guid>http://localhost:1313/projects/llms/</guid>
       <description>I believe that the future of AI is Local.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/llms/feature_main.jpg" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/llms/feature_main.jpg" />
     </item>
     
     <item>
       <title>Alarm</title>
-      <link>https://jaap-meerhof.github.io/projects/alarm/</link>
+      <link>http://localhost:1313/projects/alarm/</link>
       <pubDate>Mon, 14 Apr 2025 21:14:23 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/alarm/</guid>
+      <guid>http://localhost:1313/projects/alarm/</guid>
       <description>I created an Alarm that listens to MQTT messages.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/alarm/feature_alarm.jpeg" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/alarm/feature_alarm.jpeg" />
     </item>
     
     <item>
       <title>Master Thesis</title>
-      <link>https://jaap-meerhof.github.io/projects/master/</link>
+      <link>http://localhost:1313/projects/master/</link>
       <pubDate>Sun, 25 Jun 2023 20:53:32 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/master/</guid>
+      <guid>http://localhost:1313/projects/master/</guid>
       <description>For my master thesis I worked at the RIVM (National Dutch Institute for Health and Nature).</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/master/feature_main.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/master/feature_main.png" />
     </item>
     
     <item>
       <title>Personal Website</title>
-      <link>https://jaap-meerhof.github.io/projects/personalwebsite/</link>
+      <link>http://localhost:1313/projects/personalwebsite/</link>
       <pubDate>Sat, 24 Jun 2023 21:55:02 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/personalwebsite/</guid>
+      <guid>http://localhost:1313/projects/personalwebsite/</guid>
       <description>I always wanted to have my own website, however I did not want to deal with the front-end as JavaScript, CSS, and HTML coding is not something I enjoy as much as doing back-end work.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/personalwebsite/featurefrontpage.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/personalwebsite/featurefrontpage.png" />
     </item>
     
     <item>
       <title>JaapCloud1.0</title>
-      <link>https://jaap-meerhof.github.io/projects/jaapcloud/</link>
+      <link>http://localhost:1313/projects/jaapcloud/</link>
       <pubDate>Sat, 24 Jun 2023 18:22:10 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/jaapcloud/</guid>
+      <guid>http://localhost:1313/projects/jaapcloud/</guid>
       <description>New article!</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/jaapcloud/featureJaapCloud.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/jaapcloud/featureJaapCloud.png" />
     </item>
     
     <item>
       <title>Blockchain Connector</title>
-      <link>https://jaap-meerhof.github.io/projects/blockchain/</link>
+      <link>http://localhost:1313/projects/blockchain/</link>
       <pubDate>Sat, 23 Apr 2022 21:26:24 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/blockchain/</guid>
+      <guid>http://localhost:1313/projects/blockchain/</guid>
       <description>For the project of our Blockchain course we were tasked with creating anything as long as it would use or interact with blockchains.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/blockchain/feature_prestotezos.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/blockchain/feature_prestotezos.png" />
     </item>
     
     <item>
       <title>Bachelor Research</title>
-      <link>https://jaap-meerhof.github.io/projects/bachelor_research/</link>
+      <link>http://localhost:1313/projects/bachelor_research/</link>
       <pubDate>Thu, 01 Jul 2021 21:08:00 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/bachelor_research/</guid>
+      <guid>http://localhost:1313/projects/bachelor_research/</guid>
       <description>For my bachelor&amp;rsquo;s assignment I chose a project that involved Reinforcement Learning.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/bachelor_research/feature_research.jpg" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/bachelor_research/feature_research.jpg" />
     </item>
     
     <item>
       <title>Bachelor Design</title>
-      <link>https://jaap-meerhof.github.io/projects/bachelor_design/</link>
+      <link>http://localhost:1313/projects/bachelor_design/</link>
       <pubDate>Sun, 14 Mar 2021 21:14:23 +0200</pubDate>
       
-      <guid>https://jaap-meerhof.github.io/projects/bachelor_design/</guid>
+      <guid>http://localhost:1313/projects/bachelor_design/</guid>
       <description>For my bachelor design project we were tasked with creating a location based augmented reality app.</description>
-      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/bachelor_design/feature_utgo.png" />
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="http://localhost:1313/projects/bachelor_design/feature_utgo.png" />
     </item>
     
   </channel>
