@@ -25,7 +25,7 @@
       <pubDate>Mon, 14 Apr 2025 21:14:23 +0200</pubDate>
       
       <guid>https://jaap-meerhof.github.io/projects/alarm/</guid>
-      <description>I created an Alarm that listenes to MQTT messages.</description>
+      <description>I created an Alarm that listens to MQTT messages.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/alarm/feature_alarm.jpeg" />
     </item>
     
@@ -65,7 +65,7 @@
       <pubDate>Sat, 23 Apr 2022 21:26:24 +0200</pubDate>
       
       <guid>https://jaap-meerhof.github.io/projects/blockchain/</guid>
-      <description>For the project of our Blockchain course we were tasked in creating anything as long as it would use or interact with blockchains.</description>
+      <description>For the project of our Blockchain course we were tasked with creating anything as long as it would use or interact with blockchains.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/blockchain/feature_prestotezos.png" />
     </item>
     
@@ -85,7 +85,7 @@
       <pubDate>Sun, 14 Mar 2021 21:14:23 +0200</pubDate>
       
       <guid>https://jaap-meerhof.github.io/projects/bachelor_design/</guid>
-      <description>For my bachelor design project we were tasked in creating a location based augmented reality app.</description>
+      <description>For my bachelor design project we were tasked with creating a location based augmented reality app.</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/bachelor_design/feature_utgo.png" />
     </item>
     
