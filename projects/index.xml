@@ -6,8 +6,18 @@
     <description>Recent content in Projects on Jaap Meerhof</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en</language>
-    <copyright>© 2025 Jaap Meerhof</copyright>
+    <copyright>© 2026 Jaap Meerhof</copyright>
     <lastBuildDate>Sat, 24 Jun 2023 18:24:02 +0200</lastBuildDate><atom:link href="https://jaap-meerhof.github.io/projects/index.xml" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>Local AI</title>
+      <link>https://jaap-meerhof.github.io/projects/llms/</link>
+      <pubDate>Fri, 18 Dec 2026 16:44:33 +0200</pubDate>
+      
+      <guid>https://jaap-meerhof.github.io/projects/llms/</guid>
+      <description>I believe that the future of AI is Local.</description>
+      <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/llms/feature_main.jpg" />
+    </item>
     
     <item>
       <title>Alarm</title>
@@ -25,7 +35,7 @@
       <pubDate>Sun, 25 Jun 2023 20:53:32 +0200</pubDate>
       
       <guid>https://jaap-meerhof.github.io/projects/master/</guid>
-      <description>For my master thisis I worked at the RIVM (National Dutch Institute for Health and Nature).</description>
+      <description>For my master thesis I worked at the RIVM (National Dutch Institute for Health and Nature).</description>
       <media:content xmlns:media="http://search.yahoo.com/mrss/" url="https://jaap-meerhof.github.io/projects/master/feature_main.png" />
     </item>
     

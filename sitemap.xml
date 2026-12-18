@@ -3,13 +3,19 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
-    <loc>https://jaap-meerhof.github.io/projects/alarm/</loc>
-    <lastmod>2025-04-14T21:14:23+02:00</lastmod>
+    <loc>https://jaap-meerhof.github.io/</loc>
+    <lastmod>2026-12-18T16:44:33+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://jaap-meerhof.github.io/</loc>
+    <loc>https://jaap-meerhof.github.io/projects/llms/</loc>
+    <lastmod>2026-12-18T16:44:33+02:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://jaap-meerhof.github.io/projects/alarm/</loc>
     <lastmod>2025-04-14T21:14:23+02:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
